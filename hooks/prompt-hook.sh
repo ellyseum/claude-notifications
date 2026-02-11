@@ -62,7 +62,7 @@ if [[ "$PROMPT" =~ ^/notify[[:space:]]*(.*) ]]; then
 fi
 
 # ─── /play ─────────────────────────────────────────────────
-if [[ "$PROMPT" == *"/play"* ]]; then
+if [[ "$PROMPT" == "/play"* ]]; then
     SOUND_ARG=$(echo "$PROMPT" | sed 's/.*\/play[[:space:]]*//' | awk '{print $1}')
     SOUND_KEY=$(echo "${SOUND_ARG:-random}" | tr '[:upper:]' '[:lower:]')
 
