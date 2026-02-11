@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "rules": [
+    {
+      "min_seconds": 0,
+      "max_seconds": 5,
+      "action": "none",
+      "message": ""
+    },
+    {
+      "min_seconds": 5,
+      "max_seconds": 30,
+      "action": "beep",
+      "sound": "coin",
+      "message": "Quick task!"
+    },
+    {
+      "min_seconds": 30,
+      "max_seconds": 120,
+      "action": "beep",
+      "sound": "zelda",
+      "message": "Task complete!"
+    },
+    {
+      "min_seconds": 120,
+      "max_seconds": null,
+      "action": "beep",
+      "sound": "victory",
+      "message": "Big task finished!"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "claude-notifications",
+  "version": "1.0.0",
+  "description": "Sounds, OS notifications, and task timing for Claude Code",
+  "author": {
+    "name": "Ellyseum",
+    "email": "jocelyn@ellyseum.dev"
+  },
+  "repository": "https://github.com/ellyseum/claude-notifications",
+  "keywords": ["sounds", "notifications", "timer", "beep", "alerts"]
+}

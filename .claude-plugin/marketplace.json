@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ellyseum-claude-notifications",
+  "description": "Sounds, OS notifications, and task timing for Claude Code",
+  "owner": {
+    "name": "Ellyseum",
+    "email": "jocelyn@ellyseum.dev"
+  },
+  "plugins": [
+    {
+      "name": "claude-notifications",
+      "description": "Sounds, OS notifications, and task timing for Claude Code",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ellyseum",
+        "email": "jocelyn@ellyseum.dev"
+      },
+      "source": "./"
+    }
+  ]
+}
