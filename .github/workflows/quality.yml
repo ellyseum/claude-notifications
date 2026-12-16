@@ -1,0 +1,35 @@
+name: quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  actionlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
+
+  manifests-and-hooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: JSON files parse
+        run: |
+          set -e
+          for f in .claude-plugin/*.json hooks/hooks.json sounds.json timer.example.json; do
+            jq empty "$f"
+          done
+      - name: Hook scripts have valid bash syntax
+        run: |
+          set -e
+          for f in hooks/*.sh; do bash -n "$f"; done

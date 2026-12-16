@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# claude-notifications UserPromptSubmit hook
+# notifications UserPromptSubmit hook
 # Handles /play and /notify from prompt text, and always records timer start
 #
 

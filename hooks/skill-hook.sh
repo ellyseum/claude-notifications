@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# claude-notifications PreToolUse hook
+# notifications PreToolUse hook
 # Dispatches /play, /add-sound, and /notify skills
 #
 

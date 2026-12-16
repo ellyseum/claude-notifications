@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# claude-notifications Stop hook
+# notifications Stop hook
 # Calculates task duration and triggers actions based on config rules
 #
 

@@ -1,6 +1,6 @@
 ---
 name: add-sound
-description: Add a new jingle or notification sound to the claude-notifications library
+description: Add a new jingle or notification sound to the notifications library
 ---
 
 ## Instructions

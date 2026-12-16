@@ -1,5 +1,5 @@
 {
-  "name": "claude-notifications",
+  "name": "notifications",
   "version": "1.0.0",
   "description": "Sounds, OS notifications, and task timing for Claude Code",
   "author": {
