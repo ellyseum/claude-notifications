@@ -1,18 +1,18 @@
 {
-  "description": "claude-notifications - sounds, OS notifications, and task timing",
+  "description": "notifications - sounds, OS notifications, and task timing",
   "hooks": {
     "SessionStart": [{
-      "hooks": [{ "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh", "timeout": 5 }]
+      "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"", "timeout": 5 }]
     }],
     "PreToolUse": [{
       "matcher": "Skill",
-      "hooks": [{ "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/skill-hook.sh", "timeout": 10 }]
+      "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/skill-hook.sh\"", "timeout": 10 }]
     }],
     "UserPromptSubmit": [{
-      "hooks": [{ "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/prompt-hook.sh", "timeout": 10 }]
+      "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/prompt-hook.sh\"", "timeout": 10 }]
     }],
     "Stop": [{
-      "hooks": [{ "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/task-stop.sh", "timeout": 5 }]
+      "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/task-stop.sh\"", "timeout": 5 }]
     }]
   }
 }

@@ -5,7 +5,7 @@ description: Configure task timing rules for the current project or globally
 
 ## Instructions
 
-Configure how claude-notifications responds to different task durations.
+Configure how the notifications plugin responds to different task durations.
 
 ### Usage
 
